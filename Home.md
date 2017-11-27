@@ -12,4 +12,7 @@ To build a project using the RZCarMovement for iOS, you need version 9.0 or late
 Add your Google Maps API key to your AppDelegate.m as follows:
 
 [GMSServices provideAPIKey:@"YOUR_API_KEY"];
+
+1. Set Simulator Location Freeway Drive
+2. Capabilities->BackgroundMode->Location Update
 #
